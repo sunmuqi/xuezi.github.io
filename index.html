@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="UTF-8">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学子火腿之家的网站👋</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1a1a1a',
+            secondary: '#f5f5f5',
+            accent: '#e0e0e0',
+            dark: '#0a0a0a',
+            light: '#ffffff'
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .text-balance {
+        text-wrap: balance;
+      }
+      .transition-transform-opacity {
+        transition-property: transform, opacity;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-inter bg-light text-primary antialiased">
+  <!-- Header/Navigation -->
+  <header class="fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-6">
+        <a href="#" class="text-2xl font-semibold tracking-tight">学子火腿之家的网站👋</a>
+        <nav class="hidden md:flex space-x-8">
+          <a href="#work" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Work</a>
+          <a href="#about" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">About</a>
+          <a href="#services" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Services</a>
+          <a href="#contact" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Contact</a>
+        </nav>
+        <button class="md:hidden text-xl" id="menu-toggle">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="md:hidden hidden bg-light border-t border-accent/30" id="mobile-menu">
+      <div class="container mx-auto px-4 py-4 space-y-4">
+        <a href="#work" class="block text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Work</a>
+        <a href="#about" class="block text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">About</a>
+        <a href="#services" class="block text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Services</a>
+        <a href="#contact" class="block text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-32">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <h1 class="text-[clamp(2.5rem,6vw,4.5rem)] font-light leading-tight text-balance mb-8">
+          学子共同庆新年，电波共旅迎元旦<br class="hidden sm:block">not found!,server error
+          </h1>
+          <p class="text-[clamp(1rem,2vw,1.25rem)] text-primary/70 leading-relaxed mb-12 max-w-2xl mx-auto">
+            Creating clean, functional designs that focus on content and user experience above all else.
+          </p>
+          <a href="#work" class="inline-block border border-primary px-8 py-3 text-sm uppercase tracking-widest hover:bg-primary hover:text-light transition-colors">
+            View Our Work
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section id="work" class="py-20 bg-secondary">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light mb-4">我们是什么</h2>
+          <p class="text-primary/70 max-w-2xl mx-auto">学子火腿之家是成立于2025/8/27日的一个非盈利QQ群
+            目前，群主为BA3MDC,使用群成员推荐进行管理员选择
+          
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project 1 -->
+          <div class="group">
+            <div class="overflow-hidden mb-4">
+              <img src="http://uk.frp.one:51157/externalLinksController/chain/0.jpg?ckey=YH9QZmZdjSYZoEffdnH0vUPzdPRrItdMQEbH8XHA9iYTPZVEjI6PL1L8AsYSz1Vd" alt="Minimalist website design" class="w-full h-80 object-cover object-center transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <h3 class="text-lg font-medium mb-1"></h3>
+            <p class="text-sm text-primary/70 mb-3"></p>
+            <a href="#" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">BA4SNE<i class="fa fa-long-arrow-right ml-2"></i></a>
+              <p class="text-sm text-primary/70 mb-3">常任管理员</p>
+          </div>
+          
+          <!-- Project 2 -->
+          <div class="group">
+            <div class="overflow-hidden mb-4">
+              <img src="http://uk.frp.one:51157/externalLinksController/chain/1.jpg?ckey=bZY4qFm%2FaDjSM99kneK23aeDo2OP8eDVpQtjxTCVJhjl2%2BCBHxvWS31HcGoHw%2BKk" alt="Brand identity design" class="w-full h-80 object-cover object-center transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <h3 class="text-lg font-medium mb-1">BA3MDC</h3>
+            <p class="text-sm text-primary/70 mb-3">群主</p>
+           
+          
+          <!-- Project 3 -->
+          <div class="group">
+            <div class="overflow-hidden mb-4">
+              <img src="http://uk.frp.one:51157/externalLinksController/chain/2.jpg?ckey=aAgPTq6gXiw2ryPAatv%2BiDIBQ1oC%2FLJQXx7y3Eygnnh5K8sEHSsch7GLGXhxa3Pj" alt="Mobile app design" class="w-full h-80 object-cover object-center transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <h3 class="text-lg font-medium mb-1">八木君</h3>
+            <p class="text-sm text-primary/70 mb-3">常任管理员</p>
+            <a href="#" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors"> <i class="fa fa-long-arrow-right ml-2"></i></a>
+          </div>
+        </div>
+        
+        <div class="text-center mt-12">
+          <a href="#" class="inline-block border border-primary px-8 py-3 text-sm uppercase tracking-widest hover:bg-primary hover:text-light transition-colors">
+            以上为重要人员
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light mb-6">About Us 关于我们</h2>
+            <p class="text-primary/80 mb-6 leading-relaxed">
+              我们诞生于2025/8/27
+              我们一心为未成年人服务💁
+            <p class="text-primary/80 mb-8 leading-relaxed">
+              目前，我们有群传网站，论坛，频道，公众号等。（见下文）
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <a href="#" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">
+                <i class="fa fa- computer mr-2"></i> bilibili
+              </a>
+              <a href="#" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">
+                <i class="fa fa-drimr-2"></i> wechat
+              </a>
+              <a href="#" class="text-sm uppercase tracking-widest hover:text-primary/70 transition-colors">
+                <i class="fa fa-be mr-2"></i> QQ
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <img src="http://uk.frp.one:51157/externalLinksController/chain/appIcon.png?ckey=aKi%2BhopYXmDduynEkNbXgClhlfYBblCYBjc8A8SHqFOvg%2BeIp8sEv%2FCjaFgBz4Wf" alt="Design team at work" class="w-full h-auto max-w-md mx-auto">
+            <div class="absolute -bottom-6 -left-6 bg-light p-6 max-w-xs border border-accent">
+              <p class="italic text-primary/80">"我们不是五十万！我们只是好公民！"</p>
+              <p class="text-sm font-medium mt-2">— BI8SGS</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-secondary">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light mb-4">我们的服务</h2>
+          <p class="text-primary/70 max-w-2xl mx-auto">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-computer text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">QQ群</h3>
+            <p class="text-primary/70 leading-relaxed">
+             安静，快速解答您的问题
+            </p>
+          </div>
+          
+          <!-- Service 2 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-paint-brush text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">QSL设计</h3>
+            <p class="text-primary/70 leading-relaxed">
+              想做好看的QSL吗，来找我们
+          </div>
+          
+          <!-- Service 3 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-mobile text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">学子论坛</h3>
+            <p class="text-primary/70 leading-relaxed">
+              我们也有自己的论坛App
+            </p>
+          </div>
+          
+          <!-- Service 4 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-pencil text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">学子论坛APP</h3>
+            <p class="text-primary/70 leading-relaxed">
+              Thoughtfully crafted user interfaces and experiences that balance aesthetics with functionality.
+            </p>
+          </div>
+          
+          <!-- Service 5 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-camera text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">网络云传系统</h3>
+            <p class="text-primary/70 leading-relaxed">
+              Clean, minimalist photography that complements and enhances your brand's visual identity.
+            </p>
+          </div>
+          
+          <!-- Service 6 -->
+          <div class="bg-white p-8 border border-accent/30 hover:border-primary/30 transition-colors">
+            <i class="fa fa-code text-3xl mb-6 text-primary/80"></i>
+            <h3 class="text-xl font-medium mb-4">本网站</h3>
+            <p class="text-primary/70 leading-relaxed">
+              High-quality front-end development that brings your designs to life with clean, efficient code.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light mb-4">Client Testimonials</h2>
+          <p class="text-primary/70 max-w-2xl mx-auto">What our clients say about working with us.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-secondary p-8">
+            <div class="flex items-center mb-6">
+              <img src="https://picsum.photos/id/1027/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-medium">Sarah Johnson</h4>
+                <p class="text-sm text-primary/70">CEO, Elevate</p>
+              </div>
+            </div>
+            <p class="text-primary/80 italic leading-relaxed">
+              "Essential transformed our brand with their minimalist approach. The new website perfectly captures our ethos and has significantly improved our conversion rates."
+            </p>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="bg-secondary p-8">
+            <div class="flex items-center mb-6">
+              <img src="https://picsum.photos/id/1012/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-medium">Michael Chen</h4>
+                <p class="text-sm text-primary/70">Founder, Lumina</p>
+              </div>
+            </div>
+            <p class="text-primary/80 italic leading-relaxed">
+              "Working with Essential was a breath of fresh air. Their attention to detail and commitment to simplicity resulted in a product that exceeded our expectations."
+            </p>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="bg-secondary p-8">
+            <div class="flex items-center mb-6">
+              <img src="https://picsum.photos/id/1000/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-medium">Emma Rodriguez</h4>
+                <p class="text-sm text-primary/70">Design Director, Axis</p>
+              </div>
+            </div>
+            <p class="text-primary/80 italic leading-relaxed">
+              "The team at Essential truly understands minimalist design. They helped us refine our brand identity with a focus on simplicity and functionality that resonates with our audience."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-secondary">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div>
+            <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light mb-6">联系我们</h2>
+            <p class="text-primary/80 mb-8 leading-relaxed">
+             有任何疑问请联系BA4SNE BA3MDC 
+            </p>
+            <div class="space-y-4 mb-8">
+              <div class="flex items-start">
+                <i class="fa fa-map-marker text-xl mt-1 mr-4 text-primary/80"></i>
+                <p>哔哩哔哩<br></p>
+              </div>
+              <div class="flex items-center">
+                <i class="fa fa-envelope text-xl mr-4 text-primary/80"></i>
+                <p>edge18805111700@outlook.com</p>
+              </div>
+              <div class="flex items-center">
+                <i class="fa fa-phone text-xl mr-4 text-primary/80"></i>
+                <p>18805111700 </p>
+              </div>
+            </div>
+            
+          </div>
+          <div>
+            <form class="space-y-6">
+             
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-12 border-t border-accent/30">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <a href="#" class="text-xl font-semibold mb-4 md:mb-0">到末尾啦</a>
+        <p class="text-sm text-primary/70 text-center md:text-right">
+          &copy; 2025 BA4SNE & mTen 服务器
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-white', 'shadow-md');
+      } else {
+        navbar.classList.remove('bg-white', 'shadow-md');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuToggle.innerHTML = mobileMenu.classList.contains('hidden') 
+        ? '<i class="fa fa-bars"></i>' 
+        : '<i class="fa fa-times"></i>';
+    });
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+          
+          // Close mobile menu if open
+          if (!mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            menuToggle.innerHTML = '<i class="fa fa-bars"></i>';
+          }
+        }
+      });
+    });
+
+    // Reveal animations on scroll
+    const revealElements = document.querySelectorAll('.grid, section > div > h2, section > div > p');
+    
+    const revealOnScroll = function() {
+      for (let i = 0; i < revealElements.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = revealElements[i].getBoundingClientRect().top;
+        const elementVisible = 150;
+        
+        if (elementTop < windowHeight - elementVisible) {
+          revealElements[i].classList.add('opacity-100', 'translate-y-0');
+          revealElements[i].classList.remove('opacity-0', 'translate-y-10');
+        }
+      }
+    };
+    
+    // Set initial state
+    revealElements.forEach(el => {
+      el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+    });
+    
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); // Check on page load
+  </script>
+</body>
+</html>    
+</html>
